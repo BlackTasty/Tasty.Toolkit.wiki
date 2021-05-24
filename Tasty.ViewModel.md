@@ -1,5 +1,5 @@
 This library contains basic classes for C# WPF ViewModel binding (MVVM pattern) and also features an Observer system which is capable to detect changes to class properties and report them.
 
 Table of contents:
-* [Getting started with data binding]()
+* [Getting started with data binding](https://github.com/BlackTasty/Tasty.Toolkit/wiki/Getting-started-with-data-binding)
 * [Observing classes and collections]()
