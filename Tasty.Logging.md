@@ -6,7 +6,7 @@ Enabling logging in your application is very simple to use. All you need to get 
 Logger.Initialize();
 ```
 
-Notice that you need to call this method **before** you log with it!
+Notice that you don't need to call Initialize() if you don't plan to supply it with any parameters. Simply calling "Logger.Default" will initialize a new logger if none exists.
 
 By default the library saves the log file under "[EXE_PATH]/Logs/log.log", where EXE_PATH is the path to your executable. If you wish to change the file name, pass a string variable with the desired name.
 ```
@@ -63,6 +63,8 @@ public class SomeClass
 }
 ```
 
+***
+
 # Configuration
 The Logger class exposes some property fields which can be set:
 - AttachedConsole (IConsole): See Additional features - IConsole interface. *Default: null*
@@ -82,6 +84,8 @@ Also the static class "LoggerSettings" exposes multiple fields, which control id
 - TIMESTAMP_FORMAT_TIME: How the time in a log line should be represented. (see [DateTime.ToString() format](https://docs.microsoft.com/en-us/dotnet/api/system.datetime.tostring?view=net-5.0) *Default: "HH:mm:ss.fff"*
 - TIMESTAMP_FORMAT_SEPARATOR: The separator used between date and time in a log line. *Default: "-"*
 - SHOW_LOG_NAME: Affects only output to AttachedConsole! Controls if the file name should be printed before the log line if not the primary logger
+
+***
 
 # Additional features
 
