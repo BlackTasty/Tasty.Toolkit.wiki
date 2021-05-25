@@ -2,7 +2,7 @@ Data binding - or to be more precise the **MVVM** pattern (**M**odel-**V**iew-**
 
 In the following topics we're going to setup a basic viewmodel with properties inside.
 
-# Getting started
+## Setup
 Setting up a new viewmodel is pretty easy. All we have to do is extend a class with the "ViewModelBase" class:
 ```
 public class MainViewModel : ViewModelBase
