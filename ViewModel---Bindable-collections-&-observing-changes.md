@@ -53,3 +53,7 @@ public class Phonebook : ObservableClass
     }
 }
 ```
+
+***
+
+> Next up: [Bindable collections & observing changes](https://github.com/BlackTasty/Tasty.Toolkit/wiki/ViewModel---Commands)
