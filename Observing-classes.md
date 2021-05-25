@@ -1,7 +1,7 @@
 If you need to observe classes or collections for changes, you can use the Tasty.ViewModel.Observables namespace!
 The Observer system detects if properties in classes change and also if all values have been changed back to their original value, and sets a boolean flag accordingly. This system can be especially useful if you're working on an editor and need to show the user that they have unsaved changes.
 
-# Getting started
+## Implementation
 To implement the observer system, extend your class from either "ObservableClass" or from "IObservableClass". The advantage of extending from "ObservableClass" is that everything is setup for you and you can immediately begin hooking up observers, but if required you can do it yourself quite easily with "IObservableClass".
 
 First lets set up the class we wish to observe. If you extend from "ObservableClass" you can skip this step.
@@ -98,3 +98,7 @@ class SomeClass : ObservableClass
     }
 }
 ```
+
+***
+
+> Next up: [Bindable collections & observing changes](https://github.com/BlackTasty/Tasty.Toolkit/wiki/Bindable-collections-&-observing-changes)
