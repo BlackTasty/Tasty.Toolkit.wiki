@@ -5,7 +5,7 @@ The Observer system detects if properties in classes change and also if all valu
 To implement the observer system, extend your class from either "ObservableClass" or from "IObservableClass". The advantage of extending from "ObservableClass" is that everything is setup for you and you can immediately begin hooking up observers, but if required you can do it yourself quite easily with "IObservableClass".
 
 First lets set up the class we wish to observe. If you extend from "ObservableClass" you can skip this step.
-```
+```csharp
 class SomeClass : IObservableClass
 {
         // You can also set the access modifier to private
@@ -39,7 +39,7 @@ Now we only need to call the method "ObserveProperty(...)" inside our properties
 > Keep in mind that the first time the method "ObserveProperty(...)" is called, the observer for the property is created. This means that changes only get reported **after** the Observer is registered!
 
 > *Note that the example below assumes you're using the "ObservableClass" to extend from, but the steps for the "IObservableClass" interface are exactly the same*
-```
+```csharp
 class SomeClass : ObservableClass
 {
     private string name;
@@ -72,7 +72,7 @@ class SomeClass : ObservableClass
 > Every time a property inside the class changes, (and is hooked with the method described above) the UnsavedChanges flag is set accordingly. If all properties return to their initial value, the flag is set back to false.
 
 But what should we do if we save our data, this would mean the changed values are now our original values. This is where you would call "ResetObservers()".
-```
+```csharp
 class SomeClass : ObservableClass
 {
     ...
@@ -86,7 +86,7 @@ class SomeClass : ObservableClass
 ```
 
 Alternatively you can reset a specific observer by selecting it from the "ChangeObservers" property inside "ObserverManager":
-```
+```csharp
 class SomeClass : ObservableClass
 {
     ...
