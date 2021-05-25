@@ -70,25 +70,3 @@ public class MainViewModel : ViewModelBase
     }
 }
 ```
-
-## Change notifications in collections
-Viewmodels accept all types of objects, but in order for the viewmodel to get notifications when a list changes, we need a VeryObservableCollecton<T>. This class extends the ObservableCollection<T> to improve on the notification system.
-In our example we assume that we have a Person class with multiple properties. If we wish to make a list of Person objects bindable and get notifications on list changes, all we need to to in our viewmodel is this:
-```
-public class PeopleViewModel : ViewModelBase
-{
-    private VeryObservableCollection<Person> mPeople = new VeryObservableCollection<Person>("People");
-
-    public VeryObservableCollection<Person> People
-    {
-        get => mPeople;
-        set
-        {
-            mPeople= value;
-            InvokePropertyChanged();
-        }
-    }
-}
-```
-
-On initialization of the VeryObservableCollection we pass the name of the property. After that every item that gets added or removed fires the "PropertyChanged" event inside the collection.
