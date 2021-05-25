@@ -5,7 +5,7 @@ If you need logging not only outputted into a file but also into your applicatio
 For our example we will assume that we've already initialized our primary logger somewhere else and take a simple WPF control with a TextBlock (Name: "txt_log") inside.
 
 First of all the class which will serve as an output needs to implement the IConsole interface:
-```
+```csharp
 public class SomeControlClass : UserControl, IConsole
 {
     public SomeControlClass()
@@ -28,7 +28,7 @@ public class SomeControlClass : UserControl, IConsole
 ```
 
 After that we just need to set the "AttachedConsole" property in our primary logger to the control and we are basically done!
-```
+```csharp
 public SomeControlClass()
 {
     Logger.Default.AttachedConsole = this;
