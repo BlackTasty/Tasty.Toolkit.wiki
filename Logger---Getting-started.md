@@ -3,7 +3,7 @@ The Tasty.Logging library offers simple logging capabilities and the option to a
 # Getting started
 First of all you'll need the dependency. You can either download and build this repository yourself or pull it from NuGet (recommended):
 
-`Install-Package TastyApps.Core.Logging -Version 1.0.3`
+`Install-Package TastyApps.Core.Logging -Version 1.0.4`
 
 Enabling logging in your application is very simple to use. All you need to get started is this line of code:
 ```csharp
