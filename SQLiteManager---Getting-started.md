@@ -1,3 +1,8 @@
+
+First of all you'll need the dependency. You can either download and build this repository yourself or pull it from NuGet (recommended):
+
+`Install-Package TastyApps.Core.SQLiteManager -Version 1.0.2`
+
 Before you can work with your database you first need to set it up.
 
 ## How to set up your database
