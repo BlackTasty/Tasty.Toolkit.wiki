@@ -66,3 +66,7 @@ public class SomeClass
     }
 }
 ```
+
+***
+
+> Next up: [Configuration](https://github.com/BlackTasty/Tasty.Toolkit/wiki/Logger-Configuration)
