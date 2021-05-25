@@ -5,3 +5,5 @@
     * [Additional features](https://github.com/BlackTasty/Tasty.Toolkit/wiki/Logger---Additional-features)
   * [Tasty.ViewModel](https://github.com/BlackTasty/Tasty.Toolkit/wiki/Tasty.ViewModel)
     * [Getting started with data binding](https://github.com/BlackTasty/Tasty.Toolkit/wiki/Getting-started-with-data-binding)
+    * [Observing classes](https://github.com/BlackTasty/Tasty.Toolkit/wiki/Observing-classes)
+    * [Bindable collections & observing changes](https://github.com/BlackTasty/Tasty.Toolkit/wiki/Bindable-collections-&-observing-changes)
