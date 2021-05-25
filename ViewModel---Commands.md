@@ -116,3 +116,7 @@ We're almost done! The only thing left to do is bind our command to a control, a
 ```
 
 With all this set up our application is ready to go!
+
+***
+
+> Next up: [Mediators](https://github.com/BlackTasty/Tasty.Toolkit/wiki/ViewModel---Mediators)
