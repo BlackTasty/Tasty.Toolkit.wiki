@@ -14,3 +14,4 @@
     * [Bindable collections & observing changes](https://github.com/BlackTasty/Tasty.Toolkit/wiki/ViewModel---Bindable-collections-&-observing-changes)
     * [Commands](https://github.com/BlackTasty/Tasty.Toolkit/wiki/ViewModel---Commands)
     * [Mediators](https://github.com/BlackTasty/Tasty.Toolkit/wiki/ViewModel---Mediators)
+    * [Collections & Newtonsoft.Json](https://github.com/BlackTasty/Tasty.Toolkit/wiki/ViewModel---Collections-&-Newtonsoft.Json)
