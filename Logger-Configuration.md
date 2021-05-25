@@ -17,3 +17,7 @@ Also the static class "LoggerSettings" exposes multiple fields, which control id
 - TIMESTAMP_FORMAT_TIME: How the time in a log line should be represented. (see [DateTime.ToString() format](https://docs.microsoft.com/en-us/dotnet/api/system.datetime.tostring?view=net-5.0) *Default: "HH:mm:ss.fff"*
 - TIMESTAMP_FORMAT_SEPARATOR: The separator used between date and time in a log line. *Default: "-"*
 - SHOW_LOG_NAME: Affects only output to AttachedConsole! Controls if the file name should be printed before the log line if not the primary logger
+
+***
+
+> Next up: [Additional features](https://github.com/BlackTasty/Tasty.Toolkit/wiki/Logger---Additional-features)
