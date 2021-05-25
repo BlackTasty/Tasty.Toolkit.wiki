@@ -31,4 +31,4 @@ TableDescriptor mapping_users_roles = new TableDescriptor("mapping_users_roles",
 
 ***
 
-> Next up: [Add/Update/Delete](https://github.com/BlackTasty/Tasty.Toolkit/wiki/SQLiteManager---Add-Update-Delete)
+> Next up: [Selecting data](https://github.com/BlackTasty/Tasty.Toolkit/wiki/SQLiteManager---Selecting-data)
