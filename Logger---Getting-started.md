@@ -6,19 +6,19 @@ First of all you'll need the dependency. You can either download and build this 
 `Install-Package TastyApps.Core.Logging -Version 1.0.2`
 
 Enabling logging in your application is very simple to use. All you need to get started is this line of code:
-```
+```csharp
 Logger.Initialize();
 ```
 
 Notice that you don't need to call Initialize() if you don't plan to supply it with any parameters. Simply calling "Logger.Default" will initialize a new logger if none exists.
 
 By default the library saves the log file under "[EXE_PATH]/Logs/log.log", where EXE_PATH is the path to your executable. If you wish to change the file name, pass a string variable with the desired name.
-```
+```csharp
 Logger.Initialize("super_duper_log.log");
 ```
 
 Also if you wish to have multiple instances of a logger, generate a new Logger object like this and save it as a variable:
-```
+```csharp
 public class SomeClass
 {
     Logger additionalLogger;
@@ -33,7 +33,7 @@ The two boolean variables passed after the file name control if the log should h
 
 ## Logging lines
 By now you should have your logger ready, so the only thing left to do is log some stuff! For this the Logger class exposes multiple methods for this, each with it's own use case. In the code below are some of the methods described.
-```
+```csharp
 public class SomeClass
 {
     public SomeClass()
