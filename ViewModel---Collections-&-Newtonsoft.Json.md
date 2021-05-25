@@ -1,0 +1,7 @@
+The "Tasty.ViewModel.JsonNet" library contains a few overrides for "Tasty.ViewModel" to make sure collections play nicely with Newtonsoft.Json by adding [JSONIgnore] flags to some properties.
+Use this library if you need so save collections as json.
+
+NuGet: `Install-Package TastyApps.Core.ViewModel.JsonNet -Version 1.0.4`
+**Requires Newtonsoft.Json 9.0.0 or higher!**
+
+The steps of setting up collections of type "JsonObservableCollection<T>" and "JsonObservableStackCollection<T>" are exactly the same as described in "[Bindable collections & observing changes](https://github.com/BlackTasty/Tasty.Toolkit/wiki/ViewModel---Bindable-collections-&-observing-changes)".
