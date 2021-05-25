@@ -7,4 +7,4 @@ Table of contents:
 
 ***
 
-> Next up: [Getting started with data binding](https://github.com/BlackTasty/Tasty.Toolkit/wiki/Getting-started-with-data-binding)
+> Next up: [Getting started with data binding](https://github.com/BlackTasty/Tasty.Toolkit/wiki/ViewModel---Getting-started-with-data-binding)
