@@ -101,4 +101,4 @@ class SomeClass : ObservableClass
 
 ***
 
-> Next up: [Bindable collections & observing changes](https://github.com/BlackTasty/Tasty.Toolkit/wiki/Bindable-collections-&-observing-changes)
+> Next up: [Bindable collections & observing changes](https://github.com/BlackTasty/Tasty.Toolkit/wiki/ViewModel---Bindable-collections-&-observing-changes)
