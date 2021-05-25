@@ -3,9 +3,9 @@ Custom SQLite API which handles communication between database and application. 
 Table of contents:
 * [Getting started](https://github.com/BlackTasty/Tasty.Toolkit/wiki/SQLiteManager---Getting-started)
 * [Defining foreign keys](https://github.com/BlackTasty/Tasty.Toolkit/wiki/SQLiteManager---Defining-foreign-keys)
-* [Add/Update/Delete](https://github.com/BlackTasty/Tasty.Toolkit/wiki/SQLiteManager---Add-Update-Delete)
 * [Selecting data](https://github.com/BlackTasty/Tasty.Toolkit/wiki/SQLiteManager---Selecting-data)
+* [Add/Update/Delete](https://github.com/BlackTasty/Tasty.Toolkit/wiki/SQLiteManager---Add-Update-Delete)
 
 ***
 
-> Next up: [Getting started](https://github.com/BlackTasty/Tasty.Toolkit/wiki/Logger---Getting-started)
+> Next up: [Getting started](https://github.com/BlackTasty/Tasty.Toolkit/wiki/SQLiteManager---Getting-started)
