@@ -4,14 +4,14 @@ In the following topics we're going to setup a basic viewmodel with properties i
 
 ## Setup
 Setting up a new viewmodel is pretty easy. All we have to do is extend a class with the "ViewModelBase" class:
-```
+```csharp
 public class MainViewModel : ViewModelBase
 {
 }
 ```
 
 After this we create our bindable properties. For each property we want to bind we need both a class variable and a public property. Inside the *set* function of our property we call the method "InvokePropertyChanged()" from ViewModelBase. This in turn prompts WPF to update bindings to properties with the property name.
-```
+```csharp
 public class MainViewModel : ViewModelBase
 {
     private string mName;
@@ -53,7 +53,7 @@ public class MainViewModel : ViewModelBase
 Please note that "InvokePropertyChanged()" can be called from anywhere inside the class, but you need to provide the name of the property you're trying to update. The reason why we can omit the name inside a property is because the method will fill in the name for us.
 For example, if we want to update all of our properties with a method, we would do it like this:
 
-```
+```csharp
 public class MainViewModel : ViewModelBase
 {
     public string Name { ... }
