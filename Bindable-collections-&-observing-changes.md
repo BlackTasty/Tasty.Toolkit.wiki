@@ -3,7 +3,7 @@ Not only do they offer a better notification system, but they also allow for obs
 
 ## Change notifications in collections
 In our example we assume that we have a Person class with multiple properties. If we wish to make a list of Person objects bindable and get notifications on list changes, all we need to to in our viewmodel is this:
-```
+```csharp
 public class PeopleViewModel : ViewModelBase
 {
     private VeryObservableCollection<Person> mPeople = new VeryObservableCollection<Person>("People");
@@ -24,7 +24,7 @@ In the constructor of the VeryObservableCollection we pass the name of the prope
 
 ## Enabling Observer system
 If you need to watch changes inside a collection, all you need to do is changing the constructor call to VeryObservableCollection slightly and the class containing your collection needs to implement the "ObservableClass" or "IObservableClass" (described [here](https://github.com/BlackTasty/Tasty.Toolkit/wiki/Observing-classes)).
-```
+```csharp
 public class Phonebook : ObservableClass
 {
     private VeryObservableCollection<Person> mPeople = new VeryObservableCollection<Person>("People");
