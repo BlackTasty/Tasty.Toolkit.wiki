@@ -12,6 +12,6 @@
     * [Getting started with data binding](https://github.com/BlackTasty/Tasty.Toolkit/wiki/ViewModel---Getting-started-with-data-binding)
     * [Observing classes](https://github.com/BlackTasty/Tasty.Toolkit/wiki/ViewModel---Observing-classes)
     * [Bindable collections & observing changes](https://github.com/BlackTasty/Tasty.Toolkit/wiki/ViewModel---Bindable-collections-&-observing-changes)
+    * [Collections & Newtonsoft.Json](https://github.com/BlackTasty/Tasty.Toolkit/wiki/ViewModel---Collections-&-Newtonsoft.Json)
     * [Commands](https://github.com/BlackTasty/Tasty.Toolkit/wiki/ViewModel---Commands)
     * [Mediators](https://github.com/BlackTasty/Tasty.Toolkit/wiki/ViewModel---Mediators)
-    * [Collections & Newtonsoft.Json](https://github.com/BlackTasty/Tasty.Toolkit/wiki/ViewModel---Collections-&-Newtonsoft.Json)
