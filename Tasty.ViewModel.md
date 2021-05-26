@@ -1,9 +1,9 @@
 
 First of all you'll need the dependency. You can either
 * Pull it from NuGet (recommended):
-`Install-Package TastyApps.Core.ViewModel -Version 1.0.5`
+`Install-Package TastyApps.Core.ViewModel -Version 1.0.5.1`
 * Pull from GitHub packages:
-`dotnet add PROJECT package TastyApps.Core.ViewModel --version 1.0.5`
+`dotnet add PROJECT package TastyApps.Core.ViewModel --version 1.0.5.1`
 * Download and build this repository yourself
 
 ***
