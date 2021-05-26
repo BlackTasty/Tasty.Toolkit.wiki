@@ -3,7 +3,9 @@ Use this library if you need so save collections as json.
 
 **Requires Newtonsoft.Json 9.0.0 or higher!**
 
-NuGet: `Install-Package TastyApps.Core.ViewModel.JsonNet -Version 1.0.4`
+* NuGet: `Install-Package TastyApps.Core.ViewModel.JsonNet -Version 1.0.4`
+* GitHub packages: `dotnet add PROJECT package TastyApps.Core.ViewModel.JsonNet --version 1.0.4`
+* Or build it yourself by cloning this repository
 
 The steps of setting up collections of type "JsonObservableCollection<T>" and "JsonObservableStackCollection<T>" are exactly the same as described in "[Bindable collections & observing changes](https://github.com/BlackTasty/Tasty.Toolkit/wiki/ViewModel---Bindable-collections-&-observing-changes)".
 
