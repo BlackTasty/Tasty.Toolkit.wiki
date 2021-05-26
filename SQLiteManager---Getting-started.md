@@ -1,12 +1,15 @@
 
-First of all you'll need the dependency. You can either download and build this repository yourself or pull it from NuGet (recommended):
-
+First of all you'll need the dependency. You can either
+* Pull it from NuGet (recommended):
 `Install-Package TastyApps.Core.SQLiteManager -Version 1.0.3`
-
-Before you can work with your database you first need to set it up.
+* Pull from GitHub packages:
+`dotnet add PROJECT package TastyApps.Core.SQLiteManager --version 1.0.3`
+* Download and build this repository yourself download and build this repository yourself or pull it from NuGet (recommended):
 
 ## How to set up your database
-The best way to initialize you database is by creating a separate static class containing your database structure.
+
+Before you can work with your database you need to set it up.
+The best way to initialize your database is by creating a separate, static class containing your database structure.
 
 In this example we'll call our class "DatabaseStructure"
 ```csharp
