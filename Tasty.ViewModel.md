@@ -1,6 +1,11 @@
-First of all you'll need the dependency. You can either clone and build this repository yourself or pull it from NuGet (recommended):
 
-`Install-Package TastyApps.Core.ViewModel -Version 1.0.4`
+First of all you'll need the dependency. You can either
+* Pull it from NuGet (recommended):
+`Install-Package TastyApps.Core.ViewModel -Version 1.0.5`
+* Pull from GitHub packages:
+`dotnet add PROJECT package TastyApps.Core.ViewModel --version 1.0.5`
+* Download and build this repository yourself
+
 
 This library contains basic classes for C# WPF ViewModel binding (MVVM pattern) and also features an Observer system which is capable to detect changes to class properties and report them.
 
