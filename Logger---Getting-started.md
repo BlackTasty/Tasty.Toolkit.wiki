@@ -1,9 +1,13 @@
 The Tasty.Logging library offers simple logging capabilities and the option to attach a class to the Logger, which acts as a console for the output. (Useful in UI applications with built-in consoles)
 
 # Getting started
-First of all you'll need the dependency. You can either download and build this repository yourself or pull it from NuGet (recommended):
-
+First of all you'll need the dependency. You can either
+* Pull it from NuGet (recommended):
 `Install-Package TastyApps.Core.Logging -Version 1.0.4`
+* Pull from GitHub packages:
+`dotnet add PROJECT package TastyApps.Core.Logging --version 1.0.4`
+* Download and build this repository yourself
+
 
 Enabling logging in your application is very simple to use. All you need to get started is this line of code:
 ```csharp
