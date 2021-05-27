@@ -29,11 +29,13 @@ public class SomeClass
 
     public SomeClass()
     {
+        // The second parameter controls if the log file should generate a session id or not
+        // The third parameter toggles the regeneration of the log file. 
+        //     This means that each time you initialize the log file with the given name it is re-created
         additionalLogger = new Logger("log_additional.log", false, false);
     }
 }
 ```
-The two boolean variables passed after the file name control if the log should have a session id and if the log file should be regenerated after initialization.
 
 ## Logging lines
 By now you should have your logger ready, so the only thing left to do is log some stuff! For this the Logger class exposes multiple methods for this, each with it's own use case. In the code below are some of the methods described.
