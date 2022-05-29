@@ -34,11 +34,11 @@ class User
 Here we have a class with 4 public properties, but we may also have methods, private fields and so on in our class. Also we do not want that data from our "ProfilePicture" property get saved into our table.
 This is where we will use attributes and the new DatabaseEntry<T> class.
 There are multiple attributes available for properties, each of which configures the corresponding column:
-* [SqlitePrimaryKey]: If you use the DatabaseEntry class (recommended) you will barely use this attribute. Defines the column as PRIMARY KEY
-* [SqliteNotNull]: Defines the column for this property as NOT NULL
-* [SqliteUnique]: Defines the column as UNIQUE
-* [SqliteDefaultValue(dynamic **value**)]: Configure a default value for this column. **value** is the default value for the column.
-* [SqliteIgnore]: Tells SQLiteManager to ignore this property, thus excluding it from column generation.
+* **[SqlitePrimaryKey]**: If you use the DatabaseEntry class (recommended) you will barely use this attribute. Defines the column as PRIMARY KEY
+* **[SqliteNotNull]**: Defines the column for this property as NOT NULL
+* **[SqliteUnique]**: Defines the column as UNIQUE
+* **[SqliteDefaultValue(dynamic *value*)]**: Configure a default value for this column. **value** is the default value for the column.
+* **[SqliteIgnore]**: Tells SQLiteManager to ignore this property, thus excluding it from column generation.
 
 Also a very important attribute: **[SqliteTable]**. Attaching this to a class allows SQLiteManager to discover the class and automate generation. This attribute also has an optional parameter "tableName", which allows you to overwrite the default name picked by SQLiteManager. (Name of class in uppercase + plural)
 
