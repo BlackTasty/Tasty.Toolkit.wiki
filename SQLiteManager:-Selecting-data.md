@@ -101,4 +101,4 @@ class User : DatabaseEntry<User>
 
 ***
 
-> Next up: [Insert/Update/Delete](https://github.com/BlackTasty/Tasty.Toolkit/wiki/SQLiteManager---Insert-Update-Delete)
+> Next up: [Insert/Update/Delete](https://github.com/BlackTasty/Tasty.Toolkit/wiki/SQLiteManager:-Insert-Update-Delete)
