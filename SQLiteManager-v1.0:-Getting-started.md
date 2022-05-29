@@ -54,4 +54,4 @@ This will create all defined tables and update itself depending if you add or re
 
 ***
 
-> Next up: [Defining foreign keys](https://github.com/BlackTasty/Tasty.Toolkit/wiki/SQLiteManager-v1.0---Defining-foreign-keys)
+> Next up: [Defining foreign keys](https://github.com/BlackTasty/Tasty.Toolkit/wiki/SQLiteManager-v1.0:-Defining-foreign-keys)
