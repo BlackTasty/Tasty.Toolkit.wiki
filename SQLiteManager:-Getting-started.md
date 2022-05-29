@@ -1,3 +1,4 @@
+## Preparations
 
 First of all you'll need the dependency. You can either
 * Pull it from NuGet (recommended):
@@ -6,7 +7,7 @@ First of all you'll need the dependency. You can either
 `dotnet add PROJECT package TastyApps.Core.SQLiteManager --version 2.0.0.1`
 * Clone and build this repository yourself
 
-## How to set up your database
+## Database setup
 
 Before you can work with your database you need to set it up, but this is done very easily.
 Using class and property attributes you are able to turn any object into a table!
@@ -73,6 +74,25 @@ class User : DatabaseEntry<User>
 No matter how many objects you want to turn into a table, using this system allows for maximum flexibility!
 
 *Tip:* SQLiteManager will automatically update your tables when you add or remove columns!
+
+## Getting a table object
+
+To create new instances of a DatabaseEntry<T> objects (in our case an instance of "User"), we need to pass the right table to the constructor.
+For this we simply pull the table from our database instance like this:
+
+```csharp
+ITable userTable = Database.Instance.GetTable<User>();
+
+User user new new User(userTable);
+```
+
+But we can also pull a table by using either indexing:
+
+```csharp
+ITable tableWithIndex = Database.Instance[0]; // Returns the first table in the database
+ITable tableWithName = Database.Instance["users"]; // Returns a table with the name "users"
+```
+ 
 
 ***
 
