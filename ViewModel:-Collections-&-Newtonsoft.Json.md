@@ -11,4 +11,4 @@ The steps of setting up collections of type "JsonObservableCollection<T>" and "J
 
 ***
 
-> Next up: [Commands](https://github.com/BlackTasty/Tasty.Toolkit/wiki/ViewModel---Commands)
+> Next up: [Commands](https://github.com/BlackTasty/Tasty.Toolkit/wiki/ViewModel:-Commands)
