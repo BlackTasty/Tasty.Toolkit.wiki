@@ -76,4 +76,4 @@ No matter how many objects you want to turn into a table, using this system allo
 
 ***
 
-> Next up: [Defining relationships between tables](https://github.com/BlackTasty/Tasty.Toolkit/wiki/SQLiteManager---Defining-relationship-tables)
+> Next up: [Defining relationships between tables](https://github.com/BlackTasty/Tasty.Toolkit/wiki/SQLiteManager:-Defining-relationship-tables)
