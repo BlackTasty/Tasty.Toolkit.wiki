@@ -20,4 +20,4 @@ Also the static class "LoggerSettings" exposes multiple fields, which control id
 
 ***
 
-> Next up: [Additional features](https://github.com/BlackTasty/Tasty.Toolkit/wiki/Logger---Additional-features)
+> Next up: [Additional features](https://github.com/BlackTasty/Tasty.Toolkit/wiki/Logger:-Additional-features)
