@@ -73,4 +73,4 @@ public class MainViewModel : ViewModelBase
 
 ***
 
-> Next up: [Observing classes](https://github.com/BlackTasty/Tasty.Toolkit/wiki/ViewModel---Observing-classes)
+> Next up: [Observing classes](https://github.com/BlackTasty/Tasty.Toolkit/wiki/ViewModel:-Observing-classes)
