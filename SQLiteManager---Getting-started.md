@@ -4,7 +4,7 @@ First of all you'll need the dependency. You can either
 `Install-Package TastyApps.Core.SQLiteManager -Version 2.0.0.1`
 * Pull from GitHub packages:
 `dotnet add PROJECT package TastyApps.Core.SQLiteManager --version 2.0.0.1`
-* Download and build this repository yourself download and build this repository yourself or pull it from NuGet (recommended):
+* Clone and build this repository yourself
 
 ## How to set up your database
 
