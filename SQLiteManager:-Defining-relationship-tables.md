@@ -58,4 +58,4 @@ class Post : DatabaseEntry<Post>
 And with this everytime a user creates a post and we save our user object to the database, SQLiteManager will automatically save their posts to the database and also update our relationship table!
 ***
 
-> Next up: [Selecting data](https://github.com/BlackTasty/Tasty.Toolkit/wiki/SQLiteManager---Selecting-data)
+> Next up: [Selecting data](https://github.com/BlackTasty/Tasty.Toolkit/wiki/SQLiteManager:-Selecting-data)
