@@ -15,7 +15,7 @@
       * [Selecting data](https://github.com/BlackTasty/Tasty.Toolkit/wiki/SQLiteManager-v1.0:-Selecting-data)
       * [Add/Update/Delete](https://github.com/BlackTasty/Tasty.Toolkit/wiki/SQLiteManager-v1.0:-Add-Update-Delete)
   * [Tasty.ViewModel](https://github.com/BlackTasty/Tasty.Toolkit/wiki/Tasty.ViewModel)
-    * [Getting started with data binding](https://github.com/BlackTasty/Tasty.Toolkit/wiki/ViewModel---Getting-started-with-data-binding)
+    * [Getting started with data binding](https://github.com/BlackTasty/Tasty.Toolkit/wiki/ViewModel:-Getting-started-with-data-binding)
     * [Observing classes](https://github.com/BlackTasty/Tasty.Toolkit/wiki/ViewModel:-Observing-classes)
     * [Bindable collections & observing changes](https://github.com/BlackTasty/Tasty.Toolkit/wiki/ViewModel:-Bindable-collections-&-observing-changes)
     * [Collections & Newtonsoft.Json](https://github.com/BlackTasty/Tasty.Toolkit/wiki/ViewModel:-Collections-&-Newtonsoft.Json)
