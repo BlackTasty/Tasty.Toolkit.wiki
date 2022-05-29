@@ -4,17 +4,17 @@ Allows to create databases and INSERT, UPDATE, and DELETE rows into tables. Also
 Since version 2.0.0.1 introduces a brand-new pipeline for setting up the database structure and some breaking changes, this wiki is split into two variants:
 
 SQLiteManager 2.0.0 and up
-* [Getting started](https://github.com/BlackTasty/Tasty.Toolkit/wiki/SQLiteManager---Getting-started)
-* [Defining relationships between tables](https://github.com/BlackTasty/Tasty.Toolkit/wiki/SQLiteManager---Defining-relationship-tables)
-* [Selecting data](https://github.com/BlackTasty/Tasty.Toolkit/wiki/SQLiteManager---Selecting-data)
-* [Insert/Update/Delete](https://github.com/BlackTasty/Tasty.Toolkit/wiki/SQLiteManager---Insert-Update-Delete)
+* [Getting started](https://github.com/BlackTasty/Tasty.Toolkit/wiki/SQLiteManager:-Getting-started)
+* [Defining relationships between tables](https://github.com/BlackTasty/Tasty.Toolkit/wiki/SQLiteManager:-Defining-relationship-tables)
+* [Selecting data](https://github.com/BlackTasty/Tasty.Toolkit/wiki/SQLiteManager:-Selecting-data)
+* [Insert/Update/Delete](https://github.com/BlackTasty/Tasty.Toolkit/wiki/SQLiteManager:-Insert-Update-Delete)
 
 SQLiteManager 1.0.3 and lower:
-* [Getting started](https://github.com/BlackTasty/Tasty.Toolkit/wiki/SQLiteManager-v1.0---Getting-started)
-* [Defining foreign keys](https://github.com/BlackTasty/Tasty.Toolkit/wiki/SQLiteManager-v1.0---Defining-foreign-keys)
-* [Selecting data](https://github.com/BlackTasty/Tasty.Toolkit/wiki/SQLiteManager-v1.0---Selecting-data)
-* [Add/Update/Delete](https://github.com/BlackTasty/Tasty.Toolkit/wiki/SQLiteManager-v1.0---Add-Update-Delete)
+* [Getting started](https://github.com/BlackTasty/Tasty.Toolkit/wiki/SQLiteManager-v1.0:-Getting-started)
+* [Defining foreign keys](https://github.com/BlackTasty/Tasty.Toolkit/wiki/SQLiteManager-v1.0:-Defining-foreign-keys)
+* [Selecting data](https://github.com/BlackTasty/Tasty.Toolkit/wiki/SQLiteManager-v1.0:-Selecting-data)
+* [Add/Update/Delete](https://github.com/BlackTasty/Tasty.Toolkit/wiki/SQLiteManager-v1.0:-Add-Update-Delete)
 
 ***
 
-> Next up: [Getting started](https://github.com/BlackTasty/Tasty.Toolkit/wiki/SQLiteManager---Getting-started)
+> Next up: [Getting started](https://github.com/BlackTasty/Tasty.Toolkit/wiki/SQLiteManager:-Getting-started)
