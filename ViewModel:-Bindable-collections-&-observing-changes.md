@@ -56,4 +56,4 @@ public class Phonebook : ObservableClass
 
 ***
 
-> Next up: [Collections & Newtonsoft.Json](https://github.com/BlackTasty/Tasty.Toolkit/wiki/ViewModel---Collections-&-Newtonsoft.Json)
+> Next up: [Collections & Newtonsoft.Json](https://github.com/BlackTasty/Tasty.Toolkit/wiki/ViewModel:-Collections-&-Newtonsoft.Json)
