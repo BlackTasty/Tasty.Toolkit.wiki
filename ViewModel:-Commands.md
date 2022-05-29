@@ -119,4 +119,4 @@ With all this set up our application is ready to go!
 
 ***
 
-> Next up: [Mediators](https://github.com/BlackTasty/Tasty.Toolkit/wiki/ViewModel---Mediators)
+> Next up: [Mediators](https://github.com/BlackTasty/Tasty.Toolkit/wiki/ViewModel:-Mediators)
