@@ -40,4 +40,4 @@ ResultSet result = structure.songs.Select(columns, true, new Condition(new KeyVa
 
 ***
 
-> Next up: [Add/Update/Delete](https://github.com/BlackTasty/Tasty.Toolkit/wiki/SQLiteManager---Add-Update-Delete)
+> Next up: [Add/Update/Delete](https://github.com/BlackTasty/Tasty.Toolkit/wiki/SQLiteManager-v1.0---Add-Update-Delete)
