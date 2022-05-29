@@ -9,7 +9,7 @@ SQLiteManager 2.0.0 and up
 * [Selecting data](https://github.com/BlackTasty/Tasty.Toolkit/wiki/SQLiteManager:-Selecting-data)
 * [Insert/Update/Delete](https://github.com/BlackTasty/Tasty.Toolkit/wiki/SQLiteManager:-Insert-Update-Delete)
 
-SQLiteManager 1.0.3 and lower:
+SQLiteManager 1.0.3 and below:
 * [Getting started](https://github.com/BlackTasty/Tasty.Toolkit/wiki/SQLiteManager-v1.0:-Getting-started)
 * [Defining foreign keys](https://github.com/BlackTasty/Tasty.Toolkit/wiki/SQLiteManager-v1.0:-Defining-foreign-keys)
 * [Selecting data](https://github.com/BlackTasty/Tasty.Toolkit/wiki/SQLiteManager-v1.0:-Selecting-data)
