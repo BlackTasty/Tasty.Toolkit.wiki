@@ -1,7 +1,7 @@
 Custom SQLite API which handles communication between database and application. 
 Allows to create databases and INSERT, UPDATE, and DELETE rows into tables. Also contains methods to allow ALTER TABLE, as SQLite doesn't support it by default. (System.Data.SQLite.Core 1.0.113.1 or higher)
 
-Since version 2.0.0.1 introduces a brand-new pipeline for setting up the database structure, this wiki is split into two variants:
+Since version 2.0.0.1 introduces a brand-new pipeline for setting up the database structure and some breaking changes, this wiki is split into two variants:
 
 SQLiteManager 2.0.0 and up
 * [Getting started](https://github.com/BlackTasty/Tasty.Toolkit/wiki/SQLiteManager---Getting-started)
