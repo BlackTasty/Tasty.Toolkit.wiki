@@ -67,7 +67,7 @@ A better approach would be to create a separate class to store user settings in:
 [SqliteTable]
 class UserSettings : DatabaseEntry<UserSettings>
 {
-        [SqLiteDefaultValue(true)]
+        [SqLiteDefaultValue()]
         public bool DarkMode { get; set; }
 
         public bool ShowOffline { get; set; }
@@ -89,30 +89,61 @@ Now that we have our class for storing user settings, let's adapt our "User" cla
 [SqliteTable]
 class User : DatabaseEntry<User>
 {
-	[SqliteUnique]
-	public string Guid {get; set; }
+        // ... existing code
 	
-	public string Name { get; set; }
-	
-	public DateTime Birthday { get; set; }
-	
-	[SqliteNotNull]
-	public string Password { get; set; }
-	
-	[SqliteIgnore]
-	public Image ProfilePicture {get; set; }
-	
-	[SqliteForeignKey("mapping_user_posts")] // Tell SQLiteManager that our relationship table will be called "mapping_user_posts"
-	public List<Post> Posts {get; set; } // Contains all posts made by this user
-	
-        [SqliteForeignKey(true)] // Tell SQLiteManager to treat this object as a 1-1 relation to the table storing "UserSettings" objects
+        [SqliteForeignKey()] // Tell SQLiteManager to treat this object as a 1-1 relation to the table storing "UserSettings" objects
 	public UserSettings UserSettings {get; set; }
-	
-	public User(TableDefinition<User> table): base(table) { } // Default constructor; required by DatabaseEntry<T>
+}
+```
+
+### Many-to-many (n-m) relations
+Let's say we want to give our users the possibility to join one or more communities. In this case a user might belong to one or more communities, while a community may have one or multiple users in it.
+For this puprose the [SqliteForeignKey] attribute has yet another constructor available. Let's adapt our User class and create a new class called "Community":
+
+```csharp
+[SqliteTable]
+class Community : DatabaseEntry<Community>
+{
+        [SqliteNotNull()]
+        public string Name { get; set; }
+
+        [SqliteForeignKey("mapping_users_communities", true)] // By adding "true" we tell SqliteManager to treat this relation as a n-m relation
+        public List<User> Users { get; set; } = new List<User> Users;
+
+        public Community(TableDefinition<Community > table) : base(table)
+        {
+
+        }
 	
 	// Constructors, methods, etc...
 }
 ```
+
+```csharp
+[SqliteTable]
+class User : DatabaseEntry<User>
+{
+        // ... existing code
+
+        [SqliteForeignKey("mapping_users_communities", true)] // By adding "true" we tell SqliteManager to treat this relation as a n-m relation
+        public List<Community> Communities { get; set; } = new List<Community>();
+}
+```
+
+_Side note:_ You can also define n-m relations inside the same class. This is useful if for example we want to allow users to add friends. In this case we proceed like before, and define a list in our "User" class:
+
+```csharp
+[SqliteTable]
+class User : DatabaseEntry<User>
+{
+        // ... existing code
+
+        [SqliteForeignKey("mapping_users_friends", true)] // By adding "true" we tell SqliteManager to treat this relation as a n-m relation
+        public List<User> Friends { get; set; } = new List<User>();
+}
+```
+
+
 
 When saving or loading a user from the database, SQLiteManager will automatically save and load the state of our "UserSettings" object.
 Inside the table for our user there will be a new column for storing the ID of the "UserSettings" object, which acts as the foreign key.
