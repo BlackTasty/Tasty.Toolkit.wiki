@@ -73,7 +73,7 @@ class User : DatabaseEntry<User>
 
 No matter how many objects you want to turn into a table, using this system allows for maximum flexibility!
 
-*Tip:* SQLiteManager will automatically update your tables when you add or remove columns!
+*Tip:* SQLiteManager will automatically update your tables when you add or remove properties!
 
 ## Getting a table object
 
