@@ -170,6 +170,8 @@ public partial class App : Application
 }
 ```
 
+Once your program calls "Database.Initialize(...)" the database is created, or in case a database with the same name already exists, applies changes like added or removed columns/tables.
+
 ***
 
 > Next up: [Defining relationships between tables](https://github.com/BlackTasty/Tasty.Toolkit/wiki/SQLiteManager:-Defining-relationship-tables)
