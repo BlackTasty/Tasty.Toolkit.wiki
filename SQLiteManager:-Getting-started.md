@@ -16,19 +16,19 @@ In this example we have a class "User" we want to turn into a table, so we can s
 ```csharp
 class User
 {
-	public string Guid {get; set; }
+    public string Guid {get; set; }
 
-	public string Name { get; set; }
+    public string Name { get; set; }
 	
-	public DateTime Birthday { get; set; }
+    public DateTime Birthday { get; set; }
 	
-	public string Password { get; set; }
+    public string Password { get; set; }
 	
-	public bool DarkMode {get; set; }
+    public bool DarkMode {get; set; }
 	
-	public Image ProfilePicture {get; set; }
+    public Image ProfilePicture {get; set; }
 	
-	// Constructors, methods, etc...
+    // Constructors, methods, etc...
 }
 ```
 
@@ -49,25 +49,25 @@ So in our example we would need to change our "User" class accordingly:
 [SqliteTable]
 class User : DatabaseEntry<User>
 {
-	[SqliteUnique]
-	public string Guid {get; set; }
+    [SqliteUnique]
+    public string Guid {get; set; }
 	
-	public string Name { get; set; }
+    public string Name { get; set; }
 	
-	public DateTime Birthday { get; set; }
+    public DateTime Birthday { get; set; }
 	
-	[SqliteNotNull]
-	public string Password { get; set; }
+    [SqliteNotNull]
+    public string Password { get; set; }
 	
-	[SqliteDefaultValue(true)]
-	public bool DarkMode {get; set; }
+    SqliteDefaultValue(true)]
+    public bool DarkMode {get; set; }
 	
-	[SqliteIgnore]
-	public Image ProfilePicture {get; set; }
+    [SqliteIgnore]
+    public Image ProfilePicture {get; set; }
 	
-	public User(TableDefinition<User> table): base(table) { } // Default constructor; required by DatabaseEntry<T>
+    public User(TableDefinition<User> table): base(table) { } // Default constructor; required by DatabaseEntry<T>
 	
-	// Constructors, methods, etc...
+    // Constructors, methods, etc...
 }
 ```
 
@@ -93,6 +93,72 @@ ITable tableWithIndex = Database.Instance[0]; // Returns the first table in the 
 ITable tableWithName = Database.Instance["users"]; // Returns a table with the name "users"
 ```
  
+### Alternative way of constructing DB objects
+
+As you've seen before our "User" class is based on the "DatabaseEntry" class, which requires passing a "TableDefinition" object to the base constructor. Since we can pull any table from the Database instance, we can simplify the constructor for our "User" class like this:
+
+```csharp
+[SqliteTable]
+class User : DatabaseEntry<User>
+{
+    // ...
+	
+    public User(): base(Database.Instance.GetTable<User>()) { } // Here we select the correct table for this class via the static database instance
+	
+    // Constructors, methods, etc...
+}
+```
+
+## Initializing the database
+
+Once you're done setting up classes as database objects, we just need to initialize the database itself!
+The best place to do so is before your main code starts executing.
+
+**Example for console applications:**
+```csharp
+class Program
+{
+    private static string dbPath = "data.db";
+
+    static void Main()
+    {
+        Database.Initialize(dbPath); // Initialize database
+    }
+}
+```
+
+**Example for WinForms applications:**
+```csharp
+class Program
+{
+    private static string dbPath = "data.db";
+
+    [STAThread]
+    static void Main()
+    {
+        Database.Initialize(dbPath); // Initialize database
+        Application.EnableVisualStyles();
+        Application.SetCompatibleTextRenderingDefault(false);
+        Application.Run(new Form1());
+    }
+}
+```
+
+**Example for WPF applications:**
+
+**_Note:_** Make sure to change your "App.xaml" build action to "Page" (select your "App.xaml" file -> Properties -> Build Action)
+```csharp
+public partial class App : Application
+{
+    private static string dbPath = "data.db";
+
+    [STAThread]
+    static void Main()
+    {
+        Database.Initialize(dbPath); // Initialize database
+    }
+}
+```
 
 ***
 
