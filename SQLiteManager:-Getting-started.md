@@ -156,6 +156,13 @@ public partial class App : Application
     static void Main()
     {
         Database.Initialize(dbPath); // Initialize database
+
+        App app = new App()
+        {
+            ShutdownMode = ShutdownMode.OnMainWindowClose
+        };
+        app.InitializeComponent();
+        app.Run();
     }
 }
 ```
